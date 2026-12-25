@@ -70,7 +70,7 @@ Series write-ups of the same labs, published on [narditech.com/articles](https:/
 - MSc in Computer Science, UNICAMP (IC)
 - Professional Scrum Product Owner I (PSPO I), Scrum.org
 - ANBIMA CPA and C-PRO R (Brazilian financial-market certifications)
-- Languages: Portuguese (native), English (advanced), Spanish and French (basic)
+- Languages: Portuguese (native), English (advanced), Spanish (intermediate), French (basic)
 
 <details>
 <summary>Keywords</summary>
