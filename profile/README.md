@@ -37,7 +37,6 @@ I design and build backends where correctness matters more than hype: money that
 - **[crypto-conversion-lab](https://github.com/narditech/crypto-conversion-lab):** quote-and-execute conversion backend an AI agent can call, with server-side guardrails and an eval suite (Python, FastAPI).
 - **[lendloop](https://github.com/narditech/lendloop):** full-stack lending board with backend authorization and n8n automations over HMAC-signed webhooks (TypeScript, Next.js, Convex).
 - **[payments-django-demo](https://github.com/narditech/payments-django-demo):** Django + HTMX front-end that makes the retries in `payments-grpc-lab` visible.
-- **[cert-prep](https://github.com/narditech/cert-prep):** the tool I study with: reproducible, domain-weighted practice exams for AWS Cloud Practitioner and PSPO I (Python, LaTeX).
 - **[ai-book-discovery-mvp](https://github.com/narditech/ai-book-discovery-mvp):** proof of concept for hybrid retrieval and grounded recommendations on synthetic data (Python, MCP-style tools, GraphQL).
 
 Also featured on [narditech.com](https://narditech.com): **[AI Engineer Interview Guide (PT-BR)](https://narditech.com/ai-engineer)**, 15 interview concepts from transformers and RAG to agents, MCP, evals, and production.
