@@ -32,6 +32,8 @@ I design and build backends where correctness matters more than hype: money that
 **More labs**
 
 - **[pix-django-lab](https://github.com/narditech/pix-django-lab):** idempotent Pix payment API on Django/DRF, with a transactional outbox to Azure Service Bus, a React + TypeScript front-end, and Azure Bicep.
+- **[pqc-instant-payments-lab](https://github.com/narditech/pqc-instant-payments-lab):** hybrid post-quantum sealing of Pix- and TIPS-style payment instructions, with measured latency (Go).
+- **[pqc-crypto-custody-lab](https://github.com/narditech/pqc-crypto-custody-lab):** size and throughput costs of post-quantum signatures, and a fail-closed key migration (Go).
 - **[crypto-conversion-lab](https://github.com/narditech/crypto-conversion-lab):** quote-and-execute conversion backend an AI agent can call, with server-side guardrails and an eval suite (Python, FastAPI).
 - **[lendloop](https://github.com/narditech/lendloop):** full-stack lending board with backend authorization and n8n automations over HMAC-signed webhooks (TypeScript, Next.js, Convex).
 - **[payments-django-demo](https://github.com/narditech/payments-django-demo):** Django + HTMX front-end that makes the retries in `payments-grpc-lab` visible.
