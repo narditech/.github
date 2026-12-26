@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Senior Backend Engineer · Python · Go · .NET · Distributed Systems · FinTech &amp; Capital Markets</b><br>
-11+ years in software engineering, with transaction-heavy backends for banks and financial platforms · MSc in Computer Science (UNICAMP)
+12+ years in software engineering, with transaction-heavy backends for banks and financial platforms · MSc in Computer Science (UNICAMP)
 </p>
 
 <p align="center">
