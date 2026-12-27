@@ -32,6 +32,7 @@ I design and build backends where correctness matters more than hype: money that
 **More labs**
 
 - **[pix-django-lab](https://github.com/narditech/pix-django-lab):** idempotent Pix payment API on Django/DRF, with a transactional outbox to Azure Service Bus or OCI Queue, a React + TypeScript front-end, Azure Bicep, and Terraform for Oracle Cloud.
+- **[powerapps-pix-migration-lab](https://github.com/narditech/powerapps-pix-migration-lab):** Pix payment rules in Azure Functions, in Python and C#, on one Azure SQL database, tested on Azure for one day. The Power Apps screens are a design, not a deployed app (Python, C#, .NET 10, Azure Bicep).
 - **[pqc-instant-payments-lab](https://github.com/narditech/pqc-instant-payments-lab):** hybrid post-quantum sealing of Pix- and TIPS-style payment instructions, with measured latency (Go).
 - **[pqc-crypto-custody-lab](https://github.com/narditech/pqc-crypto-custody-lab):** size and throughput costs of post-quantum signatures, and a fail-closed key migration (Go).
 - **[crypto-conversion-lab](https://github.com/narditech/crypto-conversion-lab):** quote-and-execute conversion backend an AI agent can call, with server-side guardrails and an eval suite (Python, FastAPI).
@@ -51,6 +52,7 @@ Series write-ups of the same labs, published on [narditech.com/articles](https:/
 | [Market Events Pipeline in Go (6 parts)](https://narditech.com/articles/#market-events-go) | [Part 1](https://narditech.com/articles/market-events-go-1-duplicates-and-positions/) | [`market-events-go`](https://github.com/narditech/market-events-go) |
 | [Idempotent Payments API & Django Demo (7 parts)](https://narditech.com/articles/#payments-grpc-lab) | [Part 1](https://narditech.com/articles/payments-grpc-lab-1-money-moves-exactly-once/) | [`payments-grpc-lab`](https://github.com/narditech/payments-grpc-lab), [`payments-django-demo`](https://github.com/narditech/payments-django-demo) |
 | [Pix Exactly-Once on Django, Azure & Oracle Cloud (7 parts)](https://narditech.com/articles/#pix-django-lab) | [Part 1](https://narditech.com/articles/pix-django-lab-1-pix-exactly-once/) | [`pix-django-lab`](https://github.com/narditech/pix-django-lab) |
+| [Power Apps Pix Migration (3 parts)](https://narditech.com/articles/#powerapps-pix-migration-lab) | [Part 1](https://narditech.com/articles/powerapps-pix-migration-1-front-door-not-ledger/) | [`powerapps-pix-migration-lab`](https://github.com/narditech/powerapps-pix-migration-lab) |
 | [AI Book Discovery (6 parts)](https://narditech.com/articles/#ai-book-discovery) | [Part 1](https://narditech.com/articles/ai-book-discovery-1-discovery-bottleneck/) | [`ai-book-discovery-mvp`](https://github.com/narditech/ai-book-discovery-mvp) |
 | [Crypto Conversion Lab (4 parts)](https://narditech.com/articles/#crypto-conversion-lab) | [Part 1](https://narditech.com/articles/crypto-conversion-lab-1-agent-moves-money/) | [`crypto-conversion-lab`](https://github.com/narditech/crypto-conversion-lab) |
 
