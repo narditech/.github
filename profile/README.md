@@ -72,6 +72,8 @@ Series write-ups of the same labs, published on [narditech.com/articles](https:/
 ## Credentials
 
 - MSc in Computer Science, UNICAMP (IC)
+- [Oracle Cloud Infrastructure Certified Architect Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=E4AAD60C11791E762BFAAA8E5E2DE4D5761AAA388B63FF1312F50F805ADEF732), 2026
+- [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=FA59304715D83BFF3BD05A0D04895F14C4585C5ED33D2BBFF70FAA842325C468), 2026
 - Professional Scrum Product Owner I (PSPO I), Scrum.org
 - ANBIMA CPA and C-PRO R (Brazilian financial-market certifications)
 - Languages: Portuguese (native), English (advanced), Spanish (intermediate), French (basic)
