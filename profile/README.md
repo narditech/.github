@@ -66,10 +66,10 @@ Series write-ups of the same labs, published on [narditech.com/articles](https:/
 
 ## Experience at a glance
 
-- **Tier-1 US financial infrastructure:** backend and microservices for an enterprise shareholder-voting calculation platform (Python, FastAPI, Kafka, PostgreSQL, AWS Lambda/S3).
-- **Investment banking and markets operations:** trade-verification and calculation APIs for derivatives, FX, and fixed-income desks; reconciliation dashboards (.NET, Python, React, SQL Server).
-- **Global hardware security company:** Go and Python microservices for cryptographic-key telemetry and supply-chain monitoring (Azure Service Bus, PostgreSQL).
-- **Retail and quick-service platforms:** backend and integrations at scale (Python, Django).
+- **Tier-1 US financial infrastructure:** backend and microservices for an enterprise shareholder-voting calculation platform (Python, FastAPI, SQLAlchemy, Kafka, PostgreSQL, AWS Lambda/S3).
+- **Investment banking and markets operations:** trade-verification and calculation APIs for derivatives, FX, and fixed-income desks; internal operations screens (.NET, Entity Framework, Python, TypeScript, DevExpress, SQL Server).
+- **Global hardware security company:** Go microservices and React dashboards for the device supply chain (GORM, Azure Service Bus, PostgreSQL).
+- **Retail and quick-service platforms:** backend and integrations for self-service ordering (Python, FastAPI, Django, SQLAlchemy, SQLite, including legacy Python 2).
 
 ## Credentials
 
@@ -83,6 +83,6 @@ Series write-ups of the same labs, published on [narditech.com/articles](https:/
 <details>
 <summary>Keywords</summary>
 
-Python, FastAPI, Flask, Django, HTMX, Pydantic, asyncio, Go (Golang), C#, .NET 8, ASP.NET Core, Entity Framework, React, TypeScript, Apache Kafka, gRPC, GraphQL, REST APIs, microservices, event-driven architecture, transactional outbox, idempotency, PostgreSQL, SQL Server, DynamoDB, Redis, AWS (Lambda, S3, ECS Fargate, MSK, RDS, DynamoDB), Azure Service Bus, Azure Bicep, Terraform, Docker, GitHub Actions, Jenkins, pytest, xUnit, Testcontainers, SonarQube, observability, Prometheus, trade reconciliation, payments, ledgers, capital markets, derivatives, FX, fixed income, FinTech, LLMs, AI agents, MCP, RAG, LLM evals, Next.js, Convex, n8n, Claude, Cursor, GitHub Copilot.
+Python, FastAPI, Flask, Django, HTMX, Pydantic, asyncio, Go (Golang), C#, .NET 8, ASP.NET Core, Entity Framework, SQLAlchemy, GORM, React, TypeScript, Apache Kafka, gRPC, GraphQL, REST APIs, microservices, event-driven architecture, transactional outbox, idempotency, PostgreSQL, SQL Server, DynamoDB, Redis, AWS (Lambda, S3, ECS Fargate, MSK, RDS, DynamoDB), Azure Service Bus, Azure Bicep, Terraform, Docker, GitHub Actions, Jenkins, pytest, xUnit, Testcontainers, SonarQube, observability, Prometheus, trade reconciliation, payments, ledgers, capital markets, derivatives, FX, fixed income, FinTech, LLMs, AI agents, MCP, RAG, LLM evals, Next.js, Convex, n8n, Claude, Cursor, GitHub Copilot.
 
 </details>
